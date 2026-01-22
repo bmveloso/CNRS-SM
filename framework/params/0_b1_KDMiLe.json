@@ -1,0 +1,27 @@
+{
+  "nome_experimento": "Teste KDMiLe - Semana 0",
+  "n_teste": "2",
+  "arquivo_itens": "../base_dados/Atributos_itens.csv",
+  "arquivo_conteudo": "../base_dados/Conteudo_itens.csv",
+  "dir_resultados_saida": "./resultados/",
+  "ajuste_paralelo": "NAO",
+  "nivel_categorias": 0,
+  "subdivisao": "0",
+  "TREINO": {
+    "modo": "play",
+    "arquivo_acessos": "../base_dados/dados_por_semana/T0_treino.csv",
+    "num_max_intante": 100
+  },
+  "TESTE": {
+    "modo": "play",
+    "arquivo_acessos": "../base_dados/dados_por_semana/T0_teste.csv",
+    "tempo_reajuste": 21600,
+    "fold_inicial": 0,
+    "tempo_inicial": 604800,
+    "tempo_reajuste_folds": 21600,
+    "num_max_intante": 100
+  },
+  "VALIDACAO": {
+    "modo": "skip"
+  }
+}

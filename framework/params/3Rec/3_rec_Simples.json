@@ -1,0 +1,38 @@
+{
+  "n_abordagem": "9",
+  "subdivisao": "2",
+  "imports": [
+    "from sistemas_de_recomendacao.sr22_np_recencia_pura import SRRecenciaPura",
+    "from modelos_estocasticos.m2_markoviano import ModeloMarkoviano",
+    "from modelos_estocasticos.m3_numero_visitas import ModeloNumeroVisitas",
+    "from sistemas_de_recomendacao.sr_me_prefiltro import SRMEPreFiltro"
+  ],
+  "inits": [
+    "REC = SRRecenciaPura(n_recs=4, n_tops=4)",
+    "M1 = ModeloMarkoviano(1, 30)",
+    "M2 = ModeloMarkoviano(2, 30)",
+    "M3 = ModeloMarkoviano(3, 30)",
+    "M4 = ModeloMarkoviano(4, 30)",
+    "M4G = ModeloMarkoviano(4, 5)",
+    "NVR2 = ModeloNumeroVisitas(30, 2)",
+    "NVR3 = ModeloNumeroVisitas(30, 3)",
+    "NVR7 = ModeloNumeroVisitas(30, 7)",
+    "NVR15 = ModeloNumeroVisitas(30, 15)",
+    "NVG = ModeloNumeroVisitas(30, 29)"
+  ],
+  "sis_recs": [
+    "REC",
+    "SRMEPreFiltro(REC, M1, 1)",
+    "SRMEPreFiltro(REC, M2, 1)",
+    "SRMEPreFiltro(REC, M3, 1)",
+    "SRMEPreFiltro(REC, M4, 1)",
+    "SRMEPreFiltro(REC, M4G, 1)",
+    "SRMEPreFiltro(REC, NVR2, 1)",
+    "SRMEPreFiltro(REC, NVR3, 1)",
+    "SRMEPreFiltro(REC, NVR7, 1)",
+    "SRMEPreFiltro(REC, NVR15, 1)",
+    "SRMEPreFiltro(REC, NVG, 1)"
+  ],
+  "objetivo": "Constratar o SRN sem e com dois modelos estocásticos (5 versões de variações de parametros, todos no Modo Operação 1).",
+  "resultado_interno": ""
+}

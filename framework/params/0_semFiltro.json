@@ -1,0 +1,6 @@
+{
+  "filtro": "SF",
+  "acessos": [0, 100000],
+  "sessoes": [0, 100000],
+  "tempo_leitura": [0, 100000]
+}
